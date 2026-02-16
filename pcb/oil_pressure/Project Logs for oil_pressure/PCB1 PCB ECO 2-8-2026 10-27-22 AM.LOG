@@ -1,0 +1,15 @@
+Added Component: Designator=D?(LED5RGB)
+Add component (AddParameter): Name = "ASSEMBLY"; Value = "ASSEMBLY"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DESC"; Value = "DESCRIPTION"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANF"; Value = "CHINA YOUNG"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANF_P#"; Value = "YSL-R596CR3G4B5C-C10"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PARAM"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PARAM2"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PRICE"; Value = "PRICE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VALUE"; Value = "LED_RGB"; VariantName = "[No Variations]"
+Added Component: Designator=program(HDR1X4)
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "17-Jul-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component D? LED_RGB
+Added Member To Class: ClassName=Sheet1 Member=Component program Header 4
+Added Room: Name=Sheet1

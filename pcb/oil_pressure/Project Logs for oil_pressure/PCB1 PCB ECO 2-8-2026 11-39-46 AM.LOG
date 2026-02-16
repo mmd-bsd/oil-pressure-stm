@@ -1,0 +1,96 @@
+Change Component Comment : Designator=1 Old Comment=resistor New Comment=1K
+Change Component Designator: OldDesignator=1 NewDesignator=res
+Change Component Designator: OldDesignator=D? NewDesignator=D4
+Added Component: Designator=1k(805 res)
+Added Component: Designator=3.3K(805 res)
+Added Component: Designator=4.7k(805 res)
+Added Component: Designator=10k(805 res)
+Added Component: Designator=15k(805 res)
+Added Component: Designator=C7(0805 Capacitor)
+Added Component: Designator=C8(0805 Capacitor)
+Added Component: Designator=C10(0805 Capacitor)
+Added Component: Designator=d3(1N5822_SMD)
+Added Component: Designator=r10(805 res)
+Added Component: Designator=r11(805 res)
+Added Component: Designator=r12(805 res)
+Added Component: Designator=r13(805 res)
+Added Pin To Net: NetName=oil Pin=1k-2
+Added Pin To Net: NetName=GND Pin=3.3K-1
+Added Pin To Net: NetName=GND Pin=10k-2
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=GND Pin=C10-1
+Added Pin To Net: NetName=GND Pin=D2-2
+Added Pin To Net: NetName=Netb1_2 Pin=d3-1
+Added Pin To Net: NetName=5 Pin=d3-2
+Added Pin To Net: NetName=GND Pin=D4-2
+Added Pin To Net: NetName=GND Pin=program-3
+Added Pin To Net: NetName=3.3 Pin=program-4
+Change Net Name : Old Net Name=Net1_2 New Net Name=NetQ1_2
+Added Pin To Net: NetName=ADC Pin=3.3K-2
+Added Pin To Net: NetName=ADC Pin=15k-1
+Added Pin To Net: NetName=ADC Pin=C7-2
+Added Pin To Net: NetName=ADC Pin=U2-6
+Added Net: Name=ADC
+Added Pin To Net: NetName=BUZZ Pin=res-1
+Added Pin To Net: NetName=BUZZ Pin=U2-18
+Added Net: Name=BUZZ
+Added Pin To Net: NetName=cLK Pin=program-2
+Added Pin To Net: NetName=cLK Pin=U2-20
+Added Net: Name=cLK
+Added Pin To Net: NetName=DIO Pin=program-1
+Added Pin To Net: NetName=DIO Pin=U2-19
+Added Net: Name=DIO
+Added Pin To Net: NetName=green1 Pin=r11-2
+Added Pin To Net: NetName=green1 Pin=U2-9
+Added Net: Name=green1
+Added Pin To Net: NetName=green2 Pin=r13-2
+Added Pin To Net: NetName=green2 Pin=U2-11
+Added Net: Name=green2
+Added Pin To Net: NetName=Net1k_1 Pin=1k-1
+Added Pin To Net: NetName=Net1k_1 Pin=4.7k-1
+Added Pin To Net: NetName=Net1k_1 Pin=C8-1
+Added Pin To Net: NetName=Net1k_1 Pin=U2-13
+Added Net: Name=Net1k_1
+Added Pin To Net: NetName=Net10k_1 Pin=10k-1
+Added Pin To Net: NetName=Net10k_1 Pin=U2-1
+Added Net: Name=Net10k_1
+Added Pin To Net: NetName=Net15k_2 Pin=15k-2
+Added Pin To Net: NetName=Net15k_2 Pin=d1-1
+Added Pin To Net: NetName=Net15k_2 Pin=FUSE-2
+Added Net: Name=Net15k_2
+Added Pin To Net: NetName=NetC10_2 Pin=C10-2
+Added Pin To Net: NetName=NetC10_2 Pin=U2-4
+Added Net: Name=NetC10_2
+Added Pin To Net: NetName=NetD2_1 Pin=D2-1
+Added Pin To Net: NetName=NetD2_1 Pin=r10-1
+Added Net: Name=NetD2_1
+Added Pin To Net: NetName=NetD2_3 Pin=D2-3
+Added Pin To Net: NetName=NetD2_3 Pin=r11-1
+Added Net: Name=NetD2_3
+Added Pin To Net: NetName=NetD4_1 Pin=D4-1
+Added Pin To Net: NetName=NetD4_1 Pin=r12-1
+Added Net: Name=NetD4_1
+Added Pin To Net: NetName=NetD4_3 Pin=D4-3
+Added Pin To Net: NetName=NetD4_3 Pin=r13-1
+Added Net: Name=NetD4_3
+Added Pin To Net: NetName=red1 Pin=r10-2
+Added Pin To Net: NetName=red1 Pin=U2-8
+Added Net: Name=red1
+Added Pin To Net: NetName=red2 Pin=r12-2
+Added Pin To Net: NetName=red2 Pin=U2-10
+Added Net: Name=red2
+Added Member To Class: ClassName=Sheet1 Member=Component 1k resistor
+Added Member To Class: ClassName=Sheet1 Member=Component 3.3K resistor
+Added Member To Class: ClassName=Sheet1 Member=Component 4.7k resistor
+Added Member To Class: ClassName=Sheet1 Member=Component 10k resistor
+Added Member To Class: ClassName=Sheet1 Member=Component 15k resistor
+Added Member To Class: ClassName=Sheet1 Member=Component C7 Capacitor SMD
+Added Member To Class: ClassName=Sheet1 Member=Component C8 Capacitor SMD
+Added Member To Class: ClassName=Sheet1 Member=Component C10 Capacitor SMD
+Added Member To Class: ClassName=Sheet1 Member=Component d3 Diode
+Added Member To Class: ClassName=Sheet1 Member=Component r10 330
+Added Member To Class: ClassName=Sheet1 Member=Component r11 330
+Added Member To Class: ClassName=Sheet1 Member=Component r12 330
+Added Member To Class: ClassName=Sheet1 Member=Component r13 330
+Added Room: Name=Sheet1

@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=DIO Pin=program-1
+Removed Pin From Net: NetName=cLK Pin=program-2
+Added Pin To Net: NetName=cLK Pin=program-1
+Added Pin To Net: NetName=DIO Pin=program-2
+Added Room: Name=Sheet1

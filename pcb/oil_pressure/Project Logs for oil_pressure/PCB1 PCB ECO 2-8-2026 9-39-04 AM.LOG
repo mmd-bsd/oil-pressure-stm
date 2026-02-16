@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=BATT+ Pin=J1-1
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=oil Pin=j2-2
+Removed Member From Class: ClassName=Sheet1 Member=J?
+Change Component Footprint: Designator=J1 Old Footprint=TMS2_2 New Footprint=JST_B4B-PH-K-S(LF)(SN)
+Change Component Comment : Designator=J1 Old Comment=TMS2_2 New Comment=B4B-PH-K-S(LF)(SN)
+Change Component Designator: OldDesignator=J? NewDesignator=J2
+Change component parameters: Designator = "J1" ("J1"); Footprint = "TMS2_2"; UniqueID = "\XPKRAGDG" ("\XPKRAGDG")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/B4B-PH-K-S%20(LF)(SN)/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B4B-PH-K-S (LF)(SN)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B4B-PH-K-S%20(LF)(SN)/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=oil Pin=J1-1
+Added Pin To Net: NetName=BATT+ Pin=J1-3
+Added Pin To Net: NetName=GND Pin=J1-4
+Added Room: Name=Sheet1

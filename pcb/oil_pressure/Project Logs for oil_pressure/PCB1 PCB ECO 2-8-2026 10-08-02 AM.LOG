@@ -1,0 +1,5 @@
+Added Component: Designator=f1(Fuse 1206 smd)
+Added Pin To Net: NetName=BATT+ Pin=f1-1
+Added Pin To Net: NetName=Netd1_1 Pin=f1-2
+Added Member To Class: ClassName=Sheet1 Member=Component f1 Fuse 1206 smd
+Added Room: Name=Sheet1

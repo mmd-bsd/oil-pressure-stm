@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=GND Pin=JP1-1
+Removed Pin From Net: NetName=3.3 Pin=program-3
+Removed Pin From Net: NetName=GND Pin=program-4
+Added Pin To Net: NetName=3.3 Pin=JP1-1
+Added Pin To Net: NetName=GND Pin=program-3
+Added Pin To Net: NetName=3.3 Pin=program-4
+Added Room: Name=Sheet1

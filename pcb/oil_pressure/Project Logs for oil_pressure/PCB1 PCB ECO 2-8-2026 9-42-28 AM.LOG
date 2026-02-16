@@ -1,0 +1,3 @@
+Change Component Designator: OldDesignator=U1 NewDesignator=7805
+Change Net Name : Old Net Name=NetC2_1 New Net Name=Net7805_1
+Added Room: Name=Sheet1

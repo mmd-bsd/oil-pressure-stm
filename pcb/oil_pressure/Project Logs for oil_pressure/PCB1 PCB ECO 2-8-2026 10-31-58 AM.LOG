@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=C4 Old Footprint=1206 Capacitor New Footprint=0805 Capacitor
+Change Component Footprint: Designator=C5 Old Footprint=1206 Capacitor New Footprint=0805 Capacitor
+Change Component Footprint: Designator=C6 Old Footprint=1206 Capacitor New Footprint=0805 Capacitor
+Added Room: Name=Sheet1

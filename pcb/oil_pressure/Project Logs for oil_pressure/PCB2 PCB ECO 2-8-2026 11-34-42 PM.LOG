@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=red2 Pin=U2-9
+Removed Pin From Net: NetName=green2 Pin=U2-10
+Added Component: Designator=r14(805 res)
+Added Component: Designator=r15(805 res)
+Added Pin To Net: NetName=red2 Pin=U2-7
+Added Pin To Net: NetName=blue1 Pin=r14-2
+Added Pin To Net: NetName=blue1 Pin=U2-10
+Added Net: Name=blue1
+Added Pin To Net: NetName=blue2 Pin=r15-2
+Added Pin To Net: NetName=blue2 Pin=U2-9
+Added Net: Name=blue2
+Added Pin To Net: NetName=greeen2 Pin=U2-8
+Added Net: Name=greeen2
+Added Pin To Net: NetName=NetD2_4 Pin=D2-4
+Added Pin To Net: NetName=NetD2_4 Pin=r14-1
+Added Net: Name=NetD2_4
+Added Pin To Net: NetName=NetD4_4 Pin=D4-4
+Added Pin To Net: NetName=NetD4_4 Pin=r15-1
+Added Net: Name=NetD4_4
+Added Member To Class: ClassName=Sheet1 Member=Component r14 330
+Added Member To Class: ClassName=Sheet1 Member=Component r15 330
+Added Room: Name=Sheet1

@@ -1,0 +1,41 @@
+Removed Pin From Net: NetName=GND Pin=CN1-1
+Removed Pin From Net: NetName=BATT+ Pin=CN1-2
+Removed Pin From Net: NetName=oil Pin=CN1-3
+Removed Member From Class: ClassName=Sheet1 Member=CN1
+Removed Member From Class: ClassName=Sheet1 Member=d?
+Change Component Designator: OldDesignator=1k NewDesignator=1
+Change Component Designator: OldDesignator=b NewDesignator=b1
+Change Component Designator: OldDesignator=C? NewDesignator=C1
+Change Component Designator: OldDesignator=C? NewDesignator=C2
+Change Component Designator: OldDesignator=C? NewDesignator=C3
+Change Component Designator: OldDesignator=C? NewDesignator=C4
+Change Component Designator: OldDesignator=C? NewDesignator=C5
+Change Component Designator: OldDesignator=C? NewDesignator=C6
+Change Component Designator: OldDesignator=D1 NewDesignator=D2
+Change Component Designator: OldDesignator=d? NewDesignator=d1
+Change Component Designator: OldDesignator=T? NewDesignator=T1
+Added Component: Designator=J1(XH_4)
+Add component (AddParameter): Name = "ASSEMBLY"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DESC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DIST#"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANF_P#"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PARAM"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PARAM2"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PRICE"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VALUE"; Value = "HHDR_4"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=oil Pin=J1-2
+Added Pin To Net: NetName=BATT+ Pin=J1-3
+Added Pin To Net: NetName=GND Pin=J1-4
+Change Net Name : Old Net Name=Net1k_1 New Net Name=Net1_1
+Change Net Name : Old Net Name=Net1k_2 New Net Name=Net1_2
+Change Net Name : Old Net Name=Netb_2 New Net Name=Netb1_2
+Change Net Name : Old Net Name=NetC?_1 New Net Name=NetC2_1
+Added Member To Class: ClassName=Sheet1 Member=Component C1 10uF tan A
+Added Member To Class: ClassName=Sheet1 Member=Component C3 100uf
+Added Member To Class: ClassName=Sheet1 Member=Component C4 Capacitor SMD
+Added Member To Class: ClassName=Sheet1 Member=Component C5 Capacitor SMD
+Added Member To Class: ClassName=Sheet1 Member=Component C6 Capacitor SMD
+Added Member To Class: ClassName=Sheet1 Member=Component D2 LED_RGB
+Added Member To Class: ClassName=Sheet1 Member=Component J1 HHDR_4
+Added Room: Name=Sheet1

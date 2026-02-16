@@ -1,0 +1,47 @@
+Removed Pin From Net: NetName=BATT+ Pin=U1-1
+Added Component: Designator=1k(805 res)
+Added Component: Designator=C?(1206 Capacitor)
+Added Component: Designator=C?(Tantal CaseA)
+Added Component: Designator=C?(CAP POL2)
+Added Component: Designator=C?(1206 Capacitor)
+Added Component: Designator=C?(CAP POL3)
+Added Component: Designator=C?(1206 Capacitor)
+Added Component: Designator=d?(1N5822_SMD)
+Added Component: Designator=T?(tr1)
+Added Pin To Net: NetName=5 Pin=b-1
+Added Pin To Net: NetName=3.3 Pin=C?-1
+Added Pin To Net: NetName=5 Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=3.3 Pin=C?-2
+Added Pin To Net: NetName=5 Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=BATT+ Pin=d?-1
+Added Pin To Net: NetName=GND Pin=T?-1
+Added Pin To Net: NetName=Net1k_1 Pin=1k-1
+Added Pin To Net: NetName=Net1k_1 Pin=U2-6
+Added Net: Name=Net1k_1
+Added Pin To Net: NetName=Net1k_2 Pin=1k-2
+Added Pin To Net: NetName=Net1k_2 Pin=T?-2
+Added Net: Name=Net1k_2
+Added Pin To Net: NetName=Netb_2 Pin=b-2
+Added Pin To Net: NetName=Netb_2 Pin=T?-3
+Added Net: Name=Netb_2
+Added Pin To Net: NetName=NetC?_1 Pin=C?-1
+Added Pin To Net: NetName=NetC?_1 Pin=C?-2
+Added Pin To Net: NetName=NetC?_1 Pin=d?-2
+Added Pin To Net: NetName=NetC?_1 Pin=U1-1
+Added Net: Name=NetC?_1
+Added Member To Class: ClassName=Sheet1 Member=Component 1k resistor
+Added Member To Class: ClassName=Sheet1 Member=Component C? Capacitor SMD
+Added Member To Class: ClassName=Sheet1 Member=Component C? 10uF tan A
+Added Member To Class: ClassName=Sheet1 Member=Component C? 100uf
+Added Member To Class: ClassName=Sheet1 Member=Component C? Capacitor SMD
+Added Member To Class: ClassName=Sheet1 Member=Component C? 470uf
+Added Member To Class: ClassName=Sheet1 Member=Component C? Capacitor SMD
+Added Member To Class: ClassName=Sheet1 Member=Component d? Diode
+Added Member To Class: ClassName=Sheet1 Member=Component T? transistor NPN
+Added Room: Name=Sheet1

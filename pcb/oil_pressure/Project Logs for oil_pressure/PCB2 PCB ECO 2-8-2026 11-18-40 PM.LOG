@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=BUZZ Pin=U2-18
+Added Component: Designator=JP1(HDR1X3)
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "17-Jul-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=JP1-1
+Added Pin To Net: NetName=BUZZ Pin=U2-7
+Added Pin To Net: NetName=RX Pin=JP1-3
+Added Pin To Net: NetName=RX Pin=U2-18
+Added Net: Name=RX
+Added Pin To Net: NetName=TX Pin=JP1-2
+Added Pin To Net: NetName=TX Pin=U2-17
+Added Net: Name=TX
+Added Member To Class: ClassName=Sheet1 Member=Component JP1 Header 3
+Added Member To Class: ClassName=Sheet1 Member=Component Q1 NPN
+Added Room: Name=Sheet1

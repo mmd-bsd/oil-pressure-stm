@@ -1,0 +1,5 @@
+Board Information Report
+Filename     : E:\2026 project\oil pressure\pcb\oil_pressure\PCB2.PcbDoc
+Date         : 2/9/2026
+Time         : 12:19:50 AM
+Time Elapsed : 00:00:00

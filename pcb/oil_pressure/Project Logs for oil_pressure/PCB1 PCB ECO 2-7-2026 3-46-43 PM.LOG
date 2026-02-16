@@ -1,0 +1,10 @@
+Added Component: Designator=U?(D2PAK_2)
+Add component (AddParameter): Name = "ASSEMBLY"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DESC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANF"; Value = "TI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANF_P#"; Value = "L7805ABD2T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PARAM"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PARAM2"; Value = "7.5~25vIn, 5vOut"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PRICE"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VALUE"; Value = "7805"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component U? 7805
